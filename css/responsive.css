@@ -1,0 +1,127 @@
+@media (max-width: 992px) {
+
+    /* Navbar */
+    .navbar {
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    /* Hero Section */
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding-top: 140px;
+    }
+
+    .hero-left h1 {
+        font-size: 50px;
+    }
+
+    .hero-left h2 {
+        font-size: 28px;
+    }
+
+    .hero-left p {
+        margin: auto;
+        margin-bottom: 30px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-right img {
+        width: 300px;
+    }
+
+    /* About Section */
+    .about {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .about-left img {
+        width: 280px;
+    }
+
+    /* Skills */
+    .skills h2,
+    .projects h2,
+    .about-right h2 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Hero */
+    .hero-left h1 {
+        font-size: 40px;
+    }
+
+    .hero-left h2 {
+        font-size: 24px;
+    }
+
+    .hero-left h3 {
+        font-size: 22px;
+    }
+
+    .hero-left p {
+        font-size: 16px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hire-btn,
+    .project-btn {
+        width: 220px;
+    }
+
+    /* Projects */
+    .project-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .hero-left h1 {
+        font-size: 34px;
+    }
+
+    .hero-left h2 {
+        font-size: 20px;
+    }
+
+    .hero-right img {
+        width: 240px;
+    }
+
+    .skills h2,
+    .projects h2,
+    .about-right h2 {
+        font-size: 28px;
+    }
+}
